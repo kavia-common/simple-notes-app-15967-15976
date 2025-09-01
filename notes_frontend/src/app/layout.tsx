@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Minimal Next.js App",
-  description: "Ultra-minimal Next.js application",
+  title: "Simple Notes",
+  description: "A simple, modern notes app with a minimal light theme.",
+  applicationName: "Simple Notes",
+  icons: { icon: "/favicon.ico" },
 };
 
 export default function RootLayout({
