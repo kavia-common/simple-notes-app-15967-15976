@@ -32,9 +32,7 @@ const COLORS = {
   accent: "#f59e42",
 };
 
-export const dynamic = "error";
-export const revalidate = false;
-export const fetchCache = "only-no-store";
+
 
 export default function Home() {
   // Notes state

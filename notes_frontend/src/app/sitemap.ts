@@ -1,5 +1,8 @@
 import type { MetadataRoute } from "next";
 
+export const dynamic = "error";
+export const revalidate = false;
+
 // PUBLIC_INTERFACE
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
